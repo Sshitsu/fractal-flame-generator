@@ -4,11 +4,11 @@
 
 **Scala 2.13 · Cats Effect 3 · FS2 · Tethys · Weaver**
 
-[![Фрактал Party в неоновой палитре](pictures/party.png)](pictures/party.png)
-
-| [Energy](pictures/energy.png) | [Chill](pictures/chill.png) | [Focus](pictures/focus.png) |
-|:---:|:---:|:---:|
-| ![Energy](pictures/energy.png) | ![Chill](pictures/chill.png) | ![Focus](pictures/focus.png) |
+| [Coral Triangle](gallery/coral-triangle.png) | [Ice Fern](gallery/ice-fern.png) |
+|:---:|:---:|
+| [![Коралловый треугольник Серпинского](gallery/coral-triangle.png)](gallery/coral-triangle.png) | [![Синий фрактальный папоротник](gallery/ice-fern.png)](gallery/ice-fern.png) |
+| **[Neon Vortex](gallery/neon-vortex.png)** | **[Polar Orbit](gallery/polar-orbit.png)** |
+| [![Неоновый вихрь](gallery/neon-vortex.png)](gallery/neon-vortex.png) | [![Полярная орбита](gallery/polar-orbit.png)](gallery/polar-orbit.png) |
 
 ## Быстрый старт
 
