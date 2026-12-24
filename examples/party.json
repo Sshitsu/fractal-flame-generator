@@ -1,0 +1,7 @@
+{
+  "preset": "party",
+  "size": { "width": 1920, "height": 1080 },
+  "iterations": 1000000,
+  "seed": 5,
+  "output": "result.png"
+}
