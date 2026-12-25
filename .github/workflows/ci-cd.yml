@@ -18,8 +18,9 @@ jobs:
           cache: sbt
       - uses: sbt/setup-sbt@v1
       - name: Check formatting, lint, test and package
-        run: |
-          sbt -batch update scalafmtCheckAll scalafmtSbtCheck             scalafixEnable "scalafix --check" test package
+        run: >-
+          sbt -batch update scalafmtCheckAll scalafmtSbtCheck
+          scalafixEnable "scalafix --check" test package
       - name: Render a sample PNG
         run: |
           sbt -batch "run --preset party -w 320 -h 180 -i 25000 -o sample.png"
